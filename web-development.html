@@ -364,13 +364,13 @@ body{font-feature-settings:normal}
 .mini h3{font-size:20px;font-weight:700;letter-spacing:-.03em;margin-top:22px}
 .mini p{color:var(--muted);font-size:14.5px;margin-top:4px}
 @media (max-width:900px){.minis{grid-template-columns:1fr}}
-.wcard .mac-scr iframe{position:absolute;inset:0;width:1280px;height:800px;border:0;transform:scale(.22);transform-origin:top left;background:#fff}.wcard .iph-scr iframe{position:absolute;inset:0;width:390px;height:844px;border:0;transform:scale(.99);transform-origin:top left;background:#fff}
+.wcard .mac-scr iframe{position:absolute;inset:0;width:1280px;height:800px;border:0;transform:scale(.22);transform-origin:top left;background:#fff}.wcard .iph-scr iframe{position:absolute;inset:0;width:390px;height:844px;border:0;transform:scale(.13);transform-origin:top left;background:#fff}
 /* work grid on home */
-.wgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
-.wgrid>.wcard,.wgrid>.mini{min-width:0;height:100%}
-@media(min-width:981px){.wgrid>:nth-child(7){grid-column:2}.wgrid>:nth-child(8){grid-column:3}}
-@media (max-width:980px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.wgrid>.wcard:nth-child(4),.wgrid>.wcard:nth-child(5){grid-column:auto}}
-@media (max-width:620px){.wgrid{grid-template-columns:1fr}}
+.wgrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;align-items:stretch}
+.wgrid>.wcard,.wgrid>.mini{grid-column:span 2;min-width:0;height:100%}
+@media(min-width:981px){.wgrid>:nth-child(7){grid-column:2/span 2}.wgrid>:nth-child(8){grid-column:4/span 2}}
+@media (max-width:980px){.wgrid{grid-template-columns:repeat(4,minmax(0,1fr))}.wgrid>.wcard,.wgrid>.mini{grid-column:span 2}.wgrid>:nth-child(7),.wgrid>:nth-child(8){grid-column:auto}}
+@media (max-width:620px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.wgrid>.wcard,.wgrid>.mini{grid-column:span 2}}
 /* modal */
 .modal{position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.35);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
 .modal.open{opacity:1;visibility:visible}
