@@ -317,7 +317,8 @@ body{font-feature-settings:normal}
 .wtype{cursor:pointer;text-align:left;width:100%}
 .lp{cursor:pointer}
 /* Unified website case-study gallery */
-.website-studies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.website-studies{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px;align-items:stretch}
+.website-studies>.site-study{grid-column:span 2}
 .site-study{display:flex;flex-direction:column;min-width:0;height:100%;overflow:hidden;border-radius:24px;background:#141414;border:1px solid rgba(255,255,255,.09);color:#fff;transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
 .site-study:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 22px 50px -28px rgba(0,0,0,.8)}
 .study-visual{padding:20px 20px 0;background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 22%,#171717),#101010)}
@@ -333,9 +334,9 @@ body{font-feature-settings:normal}
 .study-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
 .study-tags span{font-size:11px;color:#d1d1d1;background:#222;border:1px solid rgba(255,255,255,.08);padding:6px 9px;border-radius:30px}
 .study-link{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:18px;color:#ff6268;font-size:13px;font-weight:600}
-@media(min-width:901px){.website-studies>.site-study:nth-child(7){grid-column:2}.website-studies>.site-study:nth-child(8){grid-column:3}}
-@media(max-width:900px){.website-studies{grid-template-columns:repeat(2,minmax(0,1fr))}.website-studies>.site-study:nth-child(7),.website-studies>.site-study:nth-child(8){grid-column:auto}}
-@media(max-width:580px){.website-studies{grid-template-columns:1fr}.study-copy{padding:20px}.study-visual{padding:16px 16px 0}}
+@media(min-width:901px){.website-studies>.site-study:nth-child(7){grid-column:2/span 2}.website-studies>.site-study:nth-child(8){grid-column:4/span 2}}
+@media(max-width:900px){.website-studies{grid-template-columns:repeat(4,minmax(0,1fr))}.website-studies>.site-study{grid-column:span 2}.website-studies>.site-study:nth-child(7),.website-studies>.site-study:nth-child(8){grid-column:auto}}
+@media(max-width:580px){.website-studies{grid-template-columns:repeat(2,minmax(0,1fr))}.website-studies>.site-study{grid-column:span 2}.study-copy{padding:20px}.study-visual{padding:16px 16px 0}}
 
 /* case studies */
 .case{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center;padding:70px 0;border-top:1px solid var(--line)}
